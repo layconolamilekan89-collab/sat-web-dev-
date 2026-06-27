@@ -2,23 +2,42 @@
 <html lang="en">
     <head>
         <title>my first website </title>
+        <link rel="stylesheet" href="./style.css">
+
+
+        <style>
+            h2{
+                color: green;
+                background-color:red;
+            }
+            .OLAMZZY{
+                color:green;
+                background-color: yellow;
+            }
+            #web{
+                color: yellow;
+                background-color: brown;
+            }
+        </style>
         <meta charset="UTF-8"/>
     </head>
-    <body>
+
+    <body style="background-color:blue;">
         <img src="./wallpaper2you_227865.jpg"width="200"/>
-        <h1>HI,WELCOME</h1>
-        <H2>THE WEB DEVELOPER</H2>
-        <p>My name is Alimi Waliyilahi Olamilekan,
+        <h1 style="color: yellow; background-color: blue;">HI,WELCOME TO MY FIRST WEBSITE</h1>
+        <H2 style="font-weight:100;">MY WEB DESIGN ASIGNMENT</H2>
+
+        <p style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: aqua;">My name is Alimi Waliyilahi Olamilekan,
             I am a web development student in university of ilesa,ilesa.
             I love technology,building things on the internet,My favourite sports is badminton,I also love football
             This is my first webpage and i built it with just html</p>
-            <h3>MY FAVOURITE WEBSITE</h3>
-            <p>I spend a lot of time on tiktok and a little time on reading and also trying to survive in this school. </p>
-            <p> FAVOURITE WEBSITE</p>
+            <h3 class="OLAMZZY">MY FAVOURITE WEBSITE</h3>
+            <h4 style="font-style: italic;text-align: center;"> BETTER DAYS AHEAD </h4>
+            <p id="web">I spend a lot of time on tiktok and a little time on reading and also trying to survive in this school. </p>
+            <p class="Olamilekan"> FAVOURITE WEBSITE</p>
              <a href="https:www.google.com">visit google-My Favourite Website</a>
 
-
-
+             
             <form action="/submit" method="post">
                 <label for="name">Your Name</label>
                 <input type="text" name="name" id="name"placeholder="enter your name e.g john doe"required>
@@ -64,7 +83,7 @@
             </video>
             <br>
             <br>
-            <h4>EMBEDED GOOGLE MAPS</h4>
+            <h4 style="font-size:20px;">EMBEDED GOOGLE MAPS</h4>
             <iframe 
             src="https://www.google.com/maps?q=okuku&output=embed" 
             width="500"
@@ -73,7 +92,7 @@
             <br>
             <br>
             <table>
-                <thead>
+                <thead style="color: aqua;">
                     <tr>
                         <th>Name </th>
                         <th>Price</th>
@@ -81,22 +100,22 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
+                    <tr style="color: white;">
                         <td>Ade</td>
                         <td>200</td>
                         <td>5</td>
-                    </tr>
+                    <tr style="color: white;">
                     <td>samuel</td>
                     <td>500</td>
                     <td>10</td>
                 </tbody>
             </table>
-            <ul>
+            <ul style="color:white;">
                 <li>ADE</li>
                 <li>WALE</li>
                 <li>OPE</li>
             </ul>
-            <ol>
+            <ol style="color: white;">
                 <li>ZAINAB</li>
                 <li>MATHEW</li>
                 <li>JOHNSON</li>
@@ -104,17 +123,60 @@
 
 
             <ul>
-                <li>FRONTEND</li>
-            <ul>
+                <li style="color: aqua;">FRONTEND</li>
+            <ul style="color: white;">
                 <li>html</li>
                 <li>css</li>
                 <li>javascript</li>
         </ul>
-            <li>BACKEND</li>
-            <ul>
+            <li style="color:aqua;">BACKEND</li>
+            <ul style="color: white;">
                 <li>html</li>
                 <li>css</li>
-        </ul>
+        </ul>.
+
+        <div>
+            <spam style="display: Block; background-color:white;">Block</spam>
+            <spam style="display: inline; background-color:brown;">inline</spam>
+            <spam style="display: inline-block; background-color: white;">inline-block</spam>
+
+            </spam>
+            </spam>
+        </div>
+
+        <br>
+
+        <br>
+
+        <div style="display: flex;flex-direction:row;gap:50px;justify-content:space-evenly;align-items:stretch;">
+            <div style="background-color:brown;">Box 1</div>
+            <div style="background-color: bisque;">Box 2</div>
+            <div style="background-color:yellow;">Box 3</div>
+        </div>
+
+        <br>
+
+
+        <div style="display: grid;grid-template-columns: repeat(3,1fr);gap: 10px;">
+            <div style="background-color:red ;"> box 1</div>
+            <div style="background-color:yellow ;">box2</div>
+            <div style="background-color:white ;">box 3</div>
+            <div style="background-color:green ;">box 4</div>
+            <div style="background-color:orange ;">box 5</div>
+            <div style="background-color:orangered ;">box 6</div>
+            <div style="background-color:purple ;">box 7</div>
+            <div style="background-color:aqua ;">box 8</div>
+            <div style="background-color:navy ;">box 9</div>
+            <div style="background-color:magenta ;">box 10</div>
+            <div style="background-color:cyan ;">box 11</div>
+            <div style="background-color:gold ;">box 12</div>
+        </div>
+
+
+        <div class="media">
+            <h1 class="phone">WALIYILAHI</h1>
+        </div>
+
  
 </body>
 </html>
